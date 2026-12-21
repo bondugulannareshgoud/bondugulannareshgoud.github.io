@@ -1,51 +1,53 @@
-# Naresh Goud Bondugula | Portfolio
+# Hi, I'm Naresh Goud Bondugula 👋
 
-Personal portfolio website (static HTML/CSS/JS, no build step).
+**Java Backend Developer** | Spring Boot · Microservices · Apache Kafka
+📍 Hyderabad, India
 
-## Before you deploy
+🌐 **Portfolio:** https://bondugulannareshgoud.github.io/
+💼 **LinkedIn:** https://www.linkedin.com/in/bondugula-naresh-goud
+✉️ **Email:** nnareshbbondugulaa@gmail.com
 
-Everything is already set up: the LinkedIn and email buttons are linked, and your resume is included as `Naresh_Goud_Resume.pdf` (the "Download résumé" button points to it). Your photo is `photo.jpg`.
+---
 
-The share-preview tags in `index.html` (`og:url`, `og:image`, `canonical`) assume your site is `https://bondugulannareshgoud.github.io/`. If your repo or URL is different, search for that address in `index.html` and replace it. `og-image.jpg` is the preview card shown when you share the link on LinkedIn or WhatsApp.
+## About me
 
-Optional: remove the "Open to new opportunities" badge in the hero of `index.html` if it doesn't apply.
+I'm a Java Backend Developer with 4+ years of experience designing, developing and maintaining enterprise applications using Java, Spring Boot and Microservices. I work on RESTful APIs, application security, inter-service communication and event-driven systems with Apache Kafka, and I care about clean, tested and maintainable code.
 
-To update your resume later, replace `Naresh_Goud_Resume.pdf` with the new file (keep the same name).
+## Experience
 
-## Deploy to GitHub Pages
+**Java Developer, Tech Mahindra** (Dec 2021 – Jan 2026), Hyderabad
+Project: RAITT Transformation for Telefónica Germany (telecommunications)
 
-### Option A: your main site at `https://<username>.github.io`
+- Built and maintained RESTful APIs and backend business logic with Java, Spring Boot and microservices for a platform supporting prepaid and postpaid services (WhatsApp SIM, NettoKom, ALDI TALK).
+- Integrated APIs with WSO2 Gateway and secured endpoints with Spring Security, OAuth 2.0 and JWT.
+- Implemented Kafka producers and consumers with retry handling, plus centralized exception handling and request validation.
+- Wrote unit tests with JUnit 5 and Mockito, used SonarQube and peer code reviews, and debugged production issues with SLF4J and the ELK Stack.
+- Documented APIs with Swagger and OpenAPI, and worked in Agile sprints with client demos and release support.
 
-1. On GitHub, create a **public** repository named exactly `<username>.github.io`.
-2. Upload `index.html`, `photo.jpg`, `og-image.jpg`, `Naresh_Goud_Resume.pdf` and `README.md` (or push them with git, see below).
-3. Go to **Settings → Pages**. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose branch `main` and folder `/ (root)`, then **Save**.
-4. Wait a minute or two. Your site will be live at `https://<username>.github.io`.
+**Independent upskilling** (Jan 2026 – present): building Shop Microservices (below).
 
-### Option B: a project site at `https://<username>.github.io/portfolio`
+## Project
 
-Same steps, but name the repository `portfolio` (or anything you like).
+**[Shop Microservices](https://github.com/bondugulannareshgoud/shop-microservices)**: a Spring Boot e-commerce backend with Eureka service discovery, Config Server, a JWT-secured API Gateway, OpenFeign with Resilience4j between services, and a separate MySQL database per service, run with Docker.
 
-### Using git from the command line
+## Tech stack
 
-```bash
-git init
-git add .
-git commit -m "Add portfolio"
-git branch -M main
-git remote add origin https://github.com/<username>/<username>.github.io.git
-git push -u origin main
-```
+| Area | Technologies |
+| --- | --- |
+| Languages | Java 8, 11, 17 |
+| Backend | Spring Boot, Spring Data JPA, REST APIs, Microservices |
+| Security | Spring Security, OAuth 2.0, JWT |
+| Messaging | Apache Kafka, event-driven architecture |
+| API and integration | WSO2 Gateway, RestTemplate, Swagger, OpenAPI |
+| Database | MySQL |
+| Testing and quality | JUnit 5, Mockito, SonarQube |
+| Build, logging, tools | Maven, Tomcat, SLF4J, ELK Stack, Git, IntelliJ IDEA, Postman, Jira |
 
-## Visitor analytics (optional, free)
+## Education and recognition
 
-1. Sign up at goatcounter.com and choose a site code (for example `naresh`).
-2. In `index.html`, find `const GOATCOUNTER_CODE=''` and put your code between the quotes: `const GOATCOUNTER_CODE='naresh'`.
-3. Commit and push. Visits will show on your GoatCounter dashboard. It uses no cookies.
+- MCA (Computer Science), Osmania University, 2020
+- Bravo Award, Tech Mahindra
 
-## Updating
+## Get in touch
 
-Edit `index.html`, commit and push. GitHub Pages redeploys automatically.
-
-## Custom domain (optional)
-
-In **Settings → Pages → Custom domain**, enter your domain and add the DNS records GitHub shows you.
+I'm open to Java backend opportunities. Feel free to reach out through my [portfolio](https://bondugulannareshgoud.github.io/), LinkedIn or email.
